@@ -528,8 +528,8 @@ This template is built on the shoulders of amazing open-source projects:
 ### **Get Help**
 
 - 📖 **Documentation** - This README covers everything
-- 🐛 **Issues** - [Report bugs](https://github.com/silicondeck/shadcn-dashboard-landing-template/issues)
-- 💬 **Discussions** - [Join conversations](https://github.com/silicondeck/shadcn-dashboard-landing-template/discussions)
+- 🐛 **Issues** - [Report bugs](https://github.com/carlosmedina-repo/shadcn-dashboard-landing/issues)
+- 💬 **Discussions** - [Join conversations](https://github.com/carlosmedina-repo/shadcn-dashboard-landing/discussions)
 
 ### **Stay Connected**
 
